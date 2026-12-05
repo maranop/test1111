@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nguyễn Văn A – Hồ sơ cá nhân</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF2F7; --panel:#14213D; --panel-text:#E8EDF7; --ink:#14213D; --muted:#4A5671;
+  --accent:#2F4BFF; --hl:#FFD66B; --line:#C9D3E3; --card:#FFFFFF;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1527; --panel:#1A2747; --panel-text:#E8EDF7; --ink:#E8EDF7; --muted:#9DABC7;
+    --accent:#7C93FF; --hl:#FFD66B; --line:#2B3A5E; --card:#16213C;
+  }
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;font-size:16px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{display:grid;grid-template-columns:340px 1fr;min-height:100vh}
+aside{background:var(--panel);color:var(--panel-text);padding:48px 32px;position:sticky;top:0;align-self:start;height:100vh;display:flex;flex-direction:column;gap:24px}
+.avatar{width:120px;height:120px;border-radius:50%;background:var(--hl);color:#14213D;display:grid;place-items:center;font-weight:800;font-size:44px}
+aside h1{margin:0;font-size:34px;line-height:1.15;font-weight:800}
+aside .role{margin:0;color:#B9C6E4}
+aside nav{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+aside nav a{text-decoration:none;padding:8px 12px;border-radius:8px;color:#D5DEF2}
+aside nav a:hover{background:rgba(255,255,255,.1)}
+.contact{margin-top:auto;display:flex;flex-direction:column;gap:6px;font-size:14px;color:#B9C6E4}
+main{padding:64px min(7vw,80px);max-width:860px}
+section{margin-bottom:64px}
+h2{font-size:28px;margin:0 0 20px;font-weight:800}
+h2::after{content:"";display:block;width:48px;height:5px;background:var(--hl);margin-top:10px;border-radius:3px}
+.lead{font-size:20px;line-height:1.6;max-width:62ch}
+p{max-width:68ch}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:500}
+.job{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.job time{color:var(--muted);font-size:14px;padding-top:3px}
+.job h3{margin:0 0 4px;font-size:18px}
+.job p{margin:0;color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.project{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.project h3{margin:0 0 8px;font-size:18px}
+.project p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.project a{color:var(--accent);font-weight:700}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:12px 24px;border-radius:10px;font-weight:700;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+#msg{margin-left:12px;color:var(--muted)}
+footer{color:var(--muted);font-size:14px}
+@media (max-width:860px){
+  .wrap{grid-template-columns:1fr}
+  aside{position:static;height:auto;padding:36px 24px}
+  .contact{margin-top:0}
+  aside nav{flex-direction:row;flex-wrap:wrap}
+  main{padding:40px 24px}
+  .job{grid-template-columns:1fr;gap:4px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside>
+    <div class="avatar" aria-hidden="true">NA</div>
+    <div>
+      <h1>Nguyễn Văn A</h1>
+      <p class="role">Lập trình viên Frontend</p>
+    </div>
+    <nav aria-label="Điều hướng">
+      <a href="GioiThieu.html">Giới thiệu</a>
+      <a href="#ky-nang">Kỹ năng</a>
+      <a href="#kinh-nghiem">Kinh nghiệm</a>
+      <a href="#du-an">Dự án</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+    <div class="contact">
+      <span>Hà Nội, Việt Nam</span>
+      <span>email@example.com</span>
+    </div>
+  </aside>
+
+  <main>
+    <section id="gioi-thieu">
+      <h2>Giới thiệu</h2>
+      <p class="lead">Xin chào, tôi là A. Tôi xây dựng các trang web nhanh, dễ dùng và dễ đọc trên mọi thiết bị.</p>
+      <p>Tôi có 3 năm kinh nghiệm làm việc với HTML, CSS và JavaScript. Ngoài giờ làm, tôi thích đọc sách, chụp ảnh và thử các công cụ mới. Hãy thay đoạn này bằng vài câu về bạn.</p>
+    </section>
+
+    <section id="ky-nang">
+      <h2>Kỹ năng</h2>
+      <ul class="chips">
+        <li>HTML &amp; CSS</li><li>JavaScript</li><li>React</li><li>Responsive design</li><li>Git</li><li>Tiếng Anh giao tiếp</li>
+      </ul>
+    </section>
+
+    <section id="kinh-nghiem">
+      <h2>Kinh nghiệm</h2>
+      <div class="job"><time>2024 – nay</time><div><h3>Frontend Developer, Công ty ABC</h3><p>Phát triển giao diện web cho sản phẩm có hơn 50.000 người dùng.</p></div></div>
+      <div class="job"><time>2022 – 2024</time><div><h3>Thực tập sinh, Công ty XYZ</h3><p>Hỗ trợ xây dựng website và sửa lỗi giao diện.</p></div></div>
+      <div class="job"><time>2018 – 2022</time><div><h3>Đại học Bách khoa</h3><p>Cử nhân Công nghệ thông tin.</p></div></div>
+    </section>
+
+    <section id="du-an">
+      <h2>Dự án</h2>
+      <div class="projects">
+        <article class="project"><h3>Website bán hàng</h3><p>Trang thương mại điện tử nhỏ, tải dưới 2 giây.</p><a href="#">Xem dự án</a></article>
+        <article class="project"><h3>Ứng dụng ghi chú</h3><p>Ghi chú và gắn thẻ, hoạt động cả khi không có mạng.</p><a href="#">Xem dự án</a></article>
+        <article class="project"><h3>Blog cá nhân</h3><p>Viết về lập trình và thiết kế giao diện.</p><a href="#">Xem dự án</a></article>
+      </div>
+    </section>
+
+    <section id="lien-he">
+      <h2>Liên hệ</h2>
+      <p>Bạn muốn hợp tác hoặc chỉ muốn trò chuyện? Hãy gửi email cho tôi.</p>
+      <p><button class="btn" id="copy" type="button">Sao chép email</button><span id="msg" role="status"></span></p>
+    </section>
+
+    <footer>© 2026 Nguyễn Văn A</footer>
+  </main>
+</div>
+<script>
+document.getElementById('copy').addEventListener('click',function(){
+  var m=document.getElementById('msg'),e='email@example.com';
+  function ok(){m.textContent='Đã sao chép email';}
+  function fail(){m.textContent='Không sao chép được. Email: '+e;}
+  try{ navigator.clipboard.writeText(e).then(ok,fail);}catch(x){fail();}
+});
+</script>
+</body>
+</html>

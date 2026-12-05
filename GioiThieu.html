@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Giới thiệu – Nguyễn Văn A</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF2F7; --ink:#14213D; --muted:#4A5671; --accent:#2F4BFF; --hl:#FFD66B; --line:#C9D3E3; --card:#FFFFFF;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0E1527; --ink:#E8EDF7; --muted:#9DABC7; --accent:#7C93FF; --line:#2B3A5E; --card:#16213C}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;font-size:16px}
+a{color:var(--accent);font-weight:700}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+main{max-width:780px;margin:0 auto;padding:48px 24px 72px}
+.back{display:inline-block;margin-bottom:32px;text-decoration:none}
+.top{display:flex;align-items:center;gap:24px;margin-bottom:40px}
+.avatar{flex:none;width:104px;height:104px;border-radius:50%;background:var(--hl);color:#14213D;display:grid;place-items:center;font-weight:800;font-size:38px}
+h1{margin:0;font-size:36px;line-height:1.15;font-weight:800}
+.role{margin:4px 0 0;color:var(--muted)}
+h2{font-size:24px;margin:48px 0 16px;font-weight:800}
+h2::after{content:"";display:block;width:48px;height:5px;background:var(--hl);margin-top:10px;border-radius:3px}
+.lead{font-size:20px;max-width:62ch}
+p{max-width:68ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;padding:0;margin:0;list-style:none}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.facts b{display:block;margin-bottom:4px}
+.facts span{color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="test.html">Quay lại trang chủ</a>
+
+  <div class="top">
+    <div class="avatar" aria-hidden="true">NA</div>
+    <div>
+      <h1>Nguyễn Văn A</h1>
+      <p class="role">Lập trình viên Frontend, Hà Nội</p>
+    </div>
+  </div>
+
+  <p class="lead">Tôi xây dựng các trang web nhanh, dễ dùng và dễ đọc trên mọi thiết bị.</p>
+
+  <h2>Câu chuyện của tôi</h2>
+  <p>Tôi bắt đầu viết code từ năm thứ hai đại học, khi tự làm một trang web cho câu lạc bộ của trường. Từ đó tôi theo nghề này và chưa thấy chán. Hãy thay đoạn này bằng câu chuyện thật của bạn.</p>
+  <p>Hiện tại tôi làm Frontend Developer tại Công ty ABC, nơi tôi phụ trách giao diện cho một sản phẩm có hơn 50.000 người dùng.</p>
+
+  <h2>Tôi làm việc như thế nào</h2>
+  <p>Tôi ưu tiên sự rõ ràng: giao diện dễ hiểu, code dễ đọc và lời nhắn dễ hiểu. Tôi thích trao đổi sớm với người làm cùng để tránh làm lại.</p>
+
+  <h2>Vài điều về tôi</h2>
+  <ul class="facts">
+    <li><b>Học vấn</b><span>Cử nhân Công nghệ thông tin, Đại học Bách khoa</span></li>
+    <li><b>Kinh nghiệm</b><span>3 năm làm web</span></li>
+    <li><b>Sở thích</b><span>Đọc sách, chụp ảnh</span></li>
+    <li><b>Ngôn ngữ</b><span>Tiếng Việt, tiếng Anh</span></li>
+  </ul>
+
+  <h2>Liên hệ</h2>
+  <p>Bạn có thể gửi email tới <a href="mailto:email@example.com">email@example.com</a>.</p>
+</main>
+</body>
+</html>
